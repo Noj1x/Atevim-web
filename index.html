@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AteVim — Minimal Neovim Distribution</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Theme sáng của Docsify (rất hợp với Neovim) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify-themeable@0/dist/css/theme-simple-light.css">
+  <style>
+    :root {
+      --base-background-color: #0d0e14;
+      --sidebar-background: #12141c;
+      --theme-color: #f05a6e; /* Màu đỏ thương hiệu từ logo AteVim */
+      --heading-color: #e6e8f0;
+    }
+    .app-name-link img {
+      max-height: 36px;
+    }
+  </style>
+</head>
+<body>
+  <div id="app">Loading AteVim docs...</div>
+  <script>
+    window.$docsify = {
+      name: 'AteVim',
+      repo: 'https://github.com/Noj1x/AteVim',
+      logo: 'AteVim.png',
+      homepage: 'content.md', // Khai báo tường minh file trang chủ
+      auto2top: true,
+      subMaxLevel: 2,
+      copyCode: {
+        buttonText: 'Copy',
+        successText: 'Copied!'
+      }
+    }
+  </script>
+  <!-- Docsify core -->
+  <script src="https://cdn.jsdelivr.net/npm/docsify@4"></script>
+  <!-- Plugin nút Copy code 1 chạm -->
+  <script src="https://cdn.jsdelivr.net/npm/docsify-copy-code/dist/docsify-copy-code.min.js"></script>
+  <!-- Highlight màu code cho Lua và Bash -->
+  <script src="https://cdn.jsdelivr.net/npm/prismjs@1/components/prism-lua.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/prismjs@1/components/prism-bash.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/prismjs@1/components/prism-powershell.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/docsify@4"></script>
+</body>
+</html>
