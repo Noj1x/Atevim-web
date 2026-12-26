@@ -16,23 +16,31 @@
     .app-name-link img {
       max-height: 36px;
     }
+    .app-name-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: #e6e8f0;
+      text-decoration: none;
+    }
   </style>
 </head>
 <body>
   <div id="app">Loading AteVim docs...</div>
   <script>
-    window.$docsify = {
-      name: '<img src="./logo.svg" alt="AteVim" style="height:28px; vertical-align:middle; margin-right:8px;"><span>AteVim</span>',
-      repo: 'https://github.com/Noj1x/AteVim',
-      logo: 'AteVim.png',
-      homepage: 'content.md', // Khai báo tường minh file trang chủ
-      auto2top: true,
-      subMaxLevel: 2,
-      copyCode: {
-        buttonText: 'Copy',
-        successText: 'Copied!'
-      }
+  window.$docsify = {
+    name: '<img src="./logo.svg" alt="AteVim" style="height:28px; vertical-align:middle; margin-right:8px;"><span>AteVim</span>',
+    repo: 'https://github.com/Noj1x/AteVim',
+    homepage: 'README.md',
+    auto2top: true,
+    subMaxLevel: 2,
+    copyCode: {
+      buttonText: 'Copy',
+      successText: 'Copied!'
     }
+  }
   </script>
   <!-- Docsify core -->
   <script src="https://cdn.jsdelivr.net/npm/docsify@4"></script>
